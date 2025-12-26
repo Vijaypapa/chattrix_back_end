@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Chattrix", "Chattrix\Chattrix.csproj", "{934B465B-3667-454C-BB66-501F572D5CF3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Chattrix.Domain", "Chattrix.Domain\Chattrix.Domain.csproj", "{70C6FBD5-661C-4ED4-B862-162813A47BC9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Chattrix.Infrastructure", "Chattrix.Infrastructure\Chattrix.Infrastructure.csproj", "{EE7326CC-5075-47E2-9006-83CBDB685672}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "common", "common", "{E004085F-AE93-463A-8C46-7833F513D9D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{934B465B-3667-454C-BB66-501F572D5CF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{934B465B-3667-454C-BB66-501F572D5CF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{934B465B-3667-454C-BB66-501F572D5CF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{934B465B-3667-454C-BB66-501F572D5CF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70C6FBD5-661C-4ED4-B862-162813A47BC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70C6FBD5-661C-4ED4-B862-162813A47BC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70C6FBD5-661C-4ED4-B862-162813A47BC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70C6FBD5-661C-4ED4-B862-162813A47BC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE7326CC-5075-47E2-9006-83CBDB685672}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE7326CC-5075-47E2-9006-83CBDB685672}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE7326CC-5075-47E2-9006-83CBDB685672}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE7326CC-5075-47E2-9006-83CBDB685672}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{70C6FBD5-661C-4ED4-B862-162813A47BC9} = {E004085F-AE93-463A-8C46-7833F513D9D9}
+		{EE7326CC-5075-47E2-9006-83CBDB685672} = {E004085F-AE93-463A-8C46-7833F513D9D9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77E28FEA-CE2C-44CA-8B17-BBBB6CCD0410}
+	EndGlobalSection
+EndGlobal

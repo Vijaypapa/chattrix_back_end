@@ -1,0 +1,2 @@
+-- comamnd
+Scaffold-DbContext "Server=127.0.0.1;Database=chattrix;Uid=root;Connection Timeout=3600;Command Timeout=3600;Pooling=true;" MySql.EntityFrameworkCore -OutputDir "Chattrix.Domain\Entities" -Context ChattrixDbContext -ContextDir "Chattrix.Infrastructure\DbContext" -Project "Chattrix.Domain" -StartupProject "Chattrix.Infrastructure" -DataAnnotations -Force
