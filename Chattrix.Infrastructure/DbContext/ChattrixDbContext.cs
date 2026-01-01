@@ -1,6 +1,5 @@
 using Chattrix.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
-using MySql.EntityFrameworkCore.Extensions;
 
 namespace Chattrix.Infrastructure.DbContext;
 
@@ -28,7 +27,7 @@ public partial class ChattrixDbContext : Microsoft.EntityFrameworkCore.DbContext
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
-        => optionsBuilder.UseMySQL("Server=127.0.0.1;Database=chattrix;Uid=root;Convert Zero Datetime=True;Connection Timeout=3600;Command Timeout=3600;Pooling=true;");
+        => optionsBuilder.UseSqlServer("Server=127.0.0.1;Database=chattrix;Uid=root;Convert Zero Datetime=True;Connection Timeout=3600;Command Timeout=3600;Pooling=true;");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

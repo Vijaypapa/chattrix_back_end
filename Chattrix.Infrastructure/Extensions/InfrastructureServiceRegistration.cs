@@ -21,7 +21,7 @@ namespace Chattrix.Infrastructure.Extensions
             #region Database Setup
 
             services.AddDbContext<ChattrixDbContext>(options =>
-            options.UseMySQL(configuration.GetConnectionString("DefaultConnection")));
+            options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
 
             #endregion
 
